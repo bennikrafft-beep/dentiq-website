@@ -22,7 +22,7 @@
   <main>
     <p><a href="./">Zurück zur Startseite</a></p>
     <h1>Datenschutzerklärung</h1>
-    <p class="muted">Gilt für die Website dent-app.de und die App Dent-App (früher DentIQ). Stand: 4. November 2026</p>
+    <p class="muted">Gilt für die Website dent-app.de und die App Dent-App (früher DentIQ). Stand: November 2026</p>
     <p>Der Schutz deiner Daten ist uns wichtig. Hier erfährst du, welche Daten bei der Nutzung der Website und der App Dent-App verarbeitet werden und zu welchen Zwecken.</p>
     <h2>1. Verantwortlicher</h2>
     <p>Benjamin Schühler<br>Bargstücken 19<br>25482 Appen<br>Deutschland<br>E-Mail: <a href="mailto:support@schuehler-apps.de">support@schuehler-apps.de</a></p>
@@ -31,9 +31,9 @@
     <p>Beim Aufruf verarbeitet unser Hosting-Anbieter technisch notwendige Daten (IP-Adresse, Datum und Uhrzeit des Abrufs, Browser und Betriebssystem), um die Seite auszuliefern und den sicheren Betrieb zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
     <p>Hosting-Anbieter ist GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (Dienst „GitHub Pages“). GitHub ist unter dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
     <h2>3. Lokale Datenverarbeitung in der App</h2>
-    <p>Dent-App speichert alle von dir erfassten Daten (Kundeninformationen, Fahrzeugdaten, Schadenserfassungen, Kalkulationen, Angebote, Aufträge, Rechnungen, Angaben zur Abtretungserklärung und Fotos) zunächst lokal auf deinem Endgerät. Auf Android-Geräten verbleiben diese Daten ausschließlich lokal, sofern du sie nicht selbst über die Export-Funktion sicherst oder teilst. Für die App ist kein Benutzerkonto nötig.</p>
+    <p>Dent-App speichert alle von dir erfassten Daten (Kundeninformationen, Fahrzeugdaten, Schadenserfassungen, Kalkulationen, Angebote, Aufträge, Rechnungen, Angaben zur Abtretungserklärung und Fotos) zunächst lokal auf deinem Endgerät. Ohne Konto verbleiben diese Daten auf Android-Geräten ausschließlich lokal, sofern du sie nicht selbst über die Export-Funktion sicherst oder teilst. Für die App ist kein Benutzerkonto nötig; ein Konto brauchst du nur für die freiwillige Synchronisierung (Abschnitt 5).</p>
     <p>Rechtsgrundlage für die lokale Speicherung ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Nutzungsvertrags) sowie Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der technischen Funktion der App).</p>
-    <p>Fotos vom Schaden kannst du direkt mit der Kamera aufnehmen oder aus deiner Foto-Galerie auswählen. Die App greift nur dann auf Kamera bzw. Galerie zu, wenn du das selbst auslöst, und nur auf die Bilder, die du auswählst. Die App speichert eine verkleinerte Kopie in ihrem eigenen Speicher; deine Originale bleiben unverändert. Fotos werden nicht an uns übertragen.</p>
+    <p>Fotos vom Schaden kannst du direkt mit der Kamera aufnehmen oder aus deiner Foto-Galerie auswählen. Die App greift nur dann auf Kamera bzw. Galerie zu, wenn du das selbst auslöst, und nur auf die Bilder, die du auswählst. Die App speichert eine verkleinerte Kopie in ihrem eigenen Speicher; deine Originale bleiben unverändert. Ohne Konto werden Fotos nicht an uns übertragen.</p>
     <p>Wenn du die Rechnungsfunktion nutzt, speichert die App die erstellten Rechnungen samt PDF, Rechnungsnummer, ggf. Storno-Vermerk sowie die dafür erforderlichen Angaben (z. B. Steuernummer / USt-ID, Bankverbindung). Beim erstmaligen Einschalten der Funktion bestätigst du einen Hinweis zu deiner eigenen Verantwortung für die formelle und steuerliche Korrektheit der Rechnungen. Die App speichert den Zeitpunkt dieser Bestätigung, die App-Version und den Gerätetyp lokal auf deinem Gerät und vermerkt den Zeitpunkt an jeder Rechnung. Diese Angaben werden nicht an uns übertragen.</p>
     <h2>4. iCloud-Synchronisierung (nur iPhone, iPad und Mac)</h2>
     <p>Auf Apple-Geräten bietet Dent-App optional eine Synchronisierung über iCloud (Apples CloudKit-Dienst) an. Dabei werden in deinem privaten iCloud-Bereich gespeichert:</p>
@@ -45,26 +45,43 @@
       <li>Rechnungen inklusive PDF, Rechnungsnummer und Storno-Vermerk</li>
       <li>Firmenstammdaten, Bankverbindung und Firmenlogo</li>
     </ul>
-    <p>Die Daten liegen in deinem eigenen, privaten iCloud-Konto. Wir haben zu keinem Zeitpunkt Zugriff darauf und speichern sie nicht auf eigenen Servern. Ergänzend gelten die Datenschutzbestimmungen von Apple. Die Android-Version nutzt keine iCloud-Synchronisierung.</p>
-    <h2>5. Berechnungsgrundlagen</h2>
+    <p>Die Daten liegen in deinem eigenen, privaten iCloud-Konto. Wir haben zu keinem Zeitpunkt Zugriff darauf und speichern sie nicht auf eigenen Servern. Ergänzend gelten die Datenschutzbestimmungen von Apple. Die Android-Version nutzt keine iCloud-Synchronisierung, sondern optional die Synchronisierung nach Abschnitt 5.</p>
+    <h2>5. Konto und Synchronisierung über Firebase (Android)</h2>
+    <p>Mit Dent-App Pro (auch in der Testphase) kannst du auf Android-Geräten freiwillig ein Konto anlegen, um deine Daten zwischen mehreren Geräten abzugleichen. Ohne Konto ändert sich an der lokalen Speicherung nichts.</p>
+    <p><strong>Anbieter:</strong> Für Konto und Synchronisierung nutzen wir Firebase, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Die synchronisierten Daten und Dateien werden in Rechenzentren in Frankfurt am Main (Region europe-west3) gespeichert. Für die Anmeldung (Firebase Authentication) kann Google Daten auch in den USA verarbeiten; dies erfolgt auf Grundlage des EU-US Data Privacy Framework bzw. der EU-Standardvertragsklauseln. Mit Google besteht ein Vertrag zur Auftragsverarbeitung. Weitere Informationen: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+    <p><strong>Kontodaten:</strong> E-Mail-Adresse, eine zufällige Nutzerkennung, bei Anmeldung mit Google auch dein Name laut Google-Konto, Zeitpunkte von Anmeldung und Registrierung. Dein Passwort wird nur verschlüsselt von Google gespeichert; wir können es nicht einsehen.</p>
+    <p><strong>Synchronisierte Daten:</strong></p>
+    <ul>
+      <li>Kundendaten (Name, Adresse, Kontaktdaten, Kundennummer, ggf. Stundenlohn)</li>
+      <li>Angebote und Aufträge, inklusive Fahrzeugdaten, erfasster Schäden, Hinweise und Zusatzpositionen</li>
+      <li>Angaben zur Abtretungserklärung und digitale Unterschriften</li>
+      <li>Fotos, die du einem Vorgang hinzufügst (verkleinert, höchstens 20 pro Fahrzeug)</li>
+      <li>Rechnungen inklusive PDF, Rechnungsnummer und Storno-Vermerk</li>
+      <li>Firmenstammdaten, Bankverbindung, Firmenlogo, Akzentfarbe und Kalkulationseinstellungen</li>
+    </ul>
+    <p><strong>Zugriff und Sicherheit:</strong> Die Übertragung erfolgt verschlüsselt, die Daten werden bei Google verschlüsselt gespeichert. Zugriff erhalten nur Geräte, die mit deinem Konto angemeldet sind; das regeln Zugriffsregeln auf dem Server. Die Daten sind nicht Ende-zu-Ende-verschlüsselt. Als Betreiber des Firebase-Projekts könnten wir sie technisch einsehen. Das tun wir nicht, außer du bittest uns ausdrücklich um Hilfe (z. B. im Support) oder wir sind gesetzlich dazu verpflichtet.</p>
+    <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von dir gewählten Synchronisierung).</p>
+    <p><strong>Daten deiner Kunden:</strong> Speicherst du mit der Synchronisierung personenbezogene Daten deiner eigenen Kunden, bist du dafür Verantwortlicher im Sinne der DSGVO und wir verarbeiten diese Daten in deinem Auftrag (Art. 28 DSGVO). Einen Vertrag zur Auftragsverarbeitung stellen wir dir auf Anfrage an <a href="mailto:support@schuehler-apps.de">support@schuehler-apps.de</a> zur Verfügung.</p>
+    <p><strong>Löschen:</strong> Gelöschte Vorgänge, Kunden und Fotos werden auch auf dem Server gelöscht bzw. als gelöscht markiert. Rechnungen bleiben wegen der gesetzlichen Aufbewahrungspflicht erhalten. Löschst du dein Konto in der App, löschen wir die zugehörigen Daten auf dem Server innerhalb von 30 Tagen; die Daten auf deinem Gerät bleiben erhalten. Zur Wiederherstellung bei technischen Fehlern bewahren wir tägliche Sicherungen für 7 Tage auf.</p>
+    <h2>6. Berechnungsgrundlagen</h2>
     <p>Die App ermittelt Arbeitswerte nach branchenüblichen Kalkulationsstrukturen. Für diese Berechnung werden keine personenbezogenen Daten an Dritte übermittelt.</p>
-    <h2>6. In-App-Käufe (Abonnement) und RevenueCat</h2>
+    <h2>7. In-App-Käufe (Abonnement) und RevenueCat</h2>
     <p>Die Zahlung für das Dent-App-Pro-Abonnement wickeln Apple (App Store) oder Google (Google Play) ab. Wir selbst erheben, sehen oder speichern keine Zahlungsdaten.</p>
     <p>Zur Verwaltung der Abonnements nutzen wir den Dienst RevenueCat (RevenueCat, Inc., USA). Dabei werden eine zufällig erzeugte, anonyme Nutzerkennung, Informationen zu Käufen und Abo-Status sowie technische Gerätedaten an RevenueCat übermittelt. Namen, Kundendaten oder Kalkulationen aus der App werden nicht übertragen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Die Übermittlung in die USA erfolgt auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework. Weitere Informationen: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
     <p>Um den Einstieg in die App zu verbessern, übermitteln wir an RevenueCat zusätzlich, wie weit du beim ersten Ausprobieren gekommen bist (zum Beispiel „Schaden erfasst“, „Angebot angesehen“, „erster Vorgang fertig“) und ob dir das Abo-Angebot angezeigt wurde. Diese Angaben hängen nur an der anonymen Nutzerkennung. Namen, Kundendaten oder Inhalte deiner Vorgänge werden dabei nicht übertragen. Rechtsgrundlage ist unser berechtigtes Interesse an einer verständlichen und gut nutzbaren App (Art. 6 Abs. 1 lit. f DSGVO). Du kannst dem jederzeit per E-Mail widersprechen.</p>
-    <h2>7. Optionale Datensicherung durch dich selbst</h2>
+    <h2>8. Optionale Datensicherung durch dich selbst</h2>
     <p>Dent-App bietet die Möglichkeit, alle App-Daten (auch Rechnungen) manuell als Datei zu exportieren. Der Export erfolgt ausschließlich auf deine aktive Auswahl hin. Wir haben keinen Zugriff auf diese Dateien.</p>
-    <h2>8. Kontakt per E-Mail</h2>
+    <h2>9. Kontakt per E-Mail</h2>
     <p>Wenn du uns per E-Mail schreibst, verarbeiten wir deine Angaben nur zur Bearbeitung deiner Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. f DSGVO.</p>
     <p>Hast du dein Abo gekündigt, fragt die App einmalig nach dem Grund. Gibst du Feedback, öffnet sich dein E-Mail-Programm mit einer vorbereiteten Nachricht. Übertragen wird nur, wenn du die E-Mail selbst abschickst. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
-    <h2>9. Weitergabe an Dritte</h2>
+    <h2>10. Weitergabe an Dritte</h2>
     <p>Personenbezogene Daten werden nicht verkauft oder zu Werbezwecken weitergegeben. Eine Weitergabe erfolgt nur, soweit dies zur technischen Bereitstellung erforderlich ist, eine gesetzliche Verpflichtung besteht oder eine andere rechtliche Grundlage dies erlaubt.</p>
-    <h2>10. Speicherdauer</h2>
-    <p>Die Speicherdauer der Daten richtet sich nach deiner Nutzung der App. Du kannst Daten jederzeit selbst löschen (durch Löschen einzelner Vorgänge, Zurücksetzen der App-Daten oder Deinstallation der App). Bei aktivierter iCloud-Synchronisierung verwaltest oder löschst du die dort gespeicherten Daten zusätzlich über deine Apple-ID-Einstellungen.</p>
-    <h2>11. Deine Rechte</h2>
+    <h2>11. Speicherdauer</h2>
+    <p>Die Speicherdauer der Daten richtet sich nach deiner Nutzung der App. Du kannst Daten jederzeit selbst löschen (durch Löschen einzelner Vorgänge, Zurücksetzen der App-Daten oder Deinstallation der App). Bei aktivierter iCloud-Synchronisierung verwaltest oder löschst du die dort gespeicherten Daten zusätzlich über deine Apple-ID-Einstellungen. Bei aktivierter Synchronisierung über Firebase gilt Abschnitt 5: Die Daten bleiben gespeichert, bis du sie löschst oder dein Konto löschst.</p>
+    <h2>12. Deine Rechte</h2>
     <p>Du kannst deine App-Daten jederzeit selbst einsehen, bearbeiten und löschen. Soweit die gesetzlichen Voraussetzungen erfüllt sind, hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
     <p>Für Anfragen schreib uns an: <a href="mailto:support@schuehler-apps.de">support@schuehler-apps.de</a></p>
-    <h2>12. Änderungen dieser Datenschutzerklärung</h2>
+    <h2>13. Änderungen dieser Datenschutzerklärung</h2>
     <p>Wir passen diese Datenschutzerklärung an, wenn sich Funktionen, Verarbeitungen oder gesetzliche Anforderungen ändern. Die aktuelle Version findest du immer auf dieser Seite.</p>
   </main>
 </body>
